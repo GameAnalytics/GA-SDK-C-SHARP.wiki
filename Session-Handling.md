@@ -1,6 +1,8 @@
 Sessions are the concept of a user spending focused time in your game - from game launch to the user leaving the game.
 
-On UWP a new session will start once the game is launched (or when the app is "resuming"). A session will end once the game is suspended.
+On UWP and Universal Windows 8 a new session will start once the game is launched (or when the app is "resuming"). A session will end once the game is suspended.
+
+On Mono / .Net 4.5 `GameAnalytics.OnStop()` should be called manually before quiting the game to create an end session event.
 
 **Session start**
  1. Generate new session.
