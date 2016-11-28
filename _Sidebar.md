@@ -1,7 +1,7 @@
 [Home](Home)  
 SETUP
 ----------------------------------
-- [Download and Installation](Download and Installation)
+- [Installation](Installation)
 - [Configure Android Studio](Configure Android Studio)
 - [Configure XCode](Configure XCode)
 - [Configure Visual Studio](Configure Visual Studio)
