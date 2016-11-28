@@ -10,58 +10,32 @@ GameAnalytics.Initialize("[game key]", "[secret key]");
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-Below is a common example of the code placed in the **GameInit** method.
+Below is a common example of the code placed in a method lets call it **OnStart** (which is called at the beginning of the game).
 
-``` c++  
-#include "GameAnalytics/GameAnalyticsBus.h"
+``` c#  
+using GameAnalyticsSDK.Net;
 
-namespace LYGame
+namespace MyGame
 {
-    void GameInit()
+    public class MyGameClass
     {
         // ... other code from your project ...
-
-        EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetEnabledInfoLog, true);
-        EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetEnabledVerboseLog, true);
+        void OnStart()
+        {
+            GameAnalytics.SetEnabledInfoLog(true);
+            GameAnalytics.SetEnabledVerboseLog(true);
     
-        EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureBuild, "0.10");
+            GameAnalytics.ConfigureBuild("0.10");
 
-        {
-            AZStd::vector<std::string> list;
-            list.push_back("gems");
-            list.push_back("gold");
-            EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableResourceCurrencies, list);
-        }
+            GameAnalytics.ConfigureAvailableResourceCurrencies("gems", "gold");
+            GameAnalytics.ConfigureAvailableResourceItemTypes("boost", "lives");
 
-        {
-            AZStd::vector<std::string> list;
-            list.push_back("boost");
-            list.push_back("lives");
-            EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableResourceItemTypes, list);
-        }
-
-        {
-            AZStd::vector<std::string> list;
-            list.push_back("ninja");
-            list.push_back("samurai");
-            EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableCustomDimensions01, list);
-        }
-
-        {
-            AZStd::vector<std::string> list;
-            list.push_back("whale");
-            list.push_back("dolphin");
-            EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableCustomDimensions02, list);
-        }
-
-        {
-            AZStd::vector<std::string> list;
-            list.push_back("horde");
-            list.push_back("alliance");
-            EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableCustomDimensions03, list);
-        }
+            GameAnalytics.ConfigureAvailableCustomDimensions01("ninja", "samurai");
+            GameAnalytics.ConfigureAvailableCustomDimensions02("whale", "dolpin");
+            GameAnalytics.ConfigureAvailableCustomDimensions03("horde", "alliance");
     
-        EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, Initialize, "[game key]", "[secret key]");
+            GameAnalytics.Initialize("[game key]", "[secret key]");
+        }
     }
 }
 ```
