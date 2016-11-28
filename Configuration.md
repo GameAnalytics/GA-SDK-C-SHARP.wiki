@@ -9,7 +9,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 **Build**
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
-``` c-sharp
+``` c#
  // Set build version
  GameAnalytics.ConfigureBuild("android 1.0.0");
 ```
@@ -23,7 +23,7 @@ Sometimes it is useful to supply this user_id manually - for example if you down
 <br>
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime when you need. 
 
-``` c-sharp
+``` c#
  GameAnalytics.ConfigureUserId("user1234567879");
 ```
 <br>
@@ -36,7 +36,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 > Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. Games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning what dimension values can be used.
 
 <br>
-``` c-sharp
+``` c#
 GameAnalytics.ConfigureAvailableResourceCurrencies("gems", "gold");
 GameAnalytics.ConfigureAvailableResourceItemTypes("boost", "lives");
 GameAnalytics.ConfigureAvailableCustomDimensions01("ninja", "samurai");
