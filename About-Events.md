@@ -2,7 +2,7 @@ GameAnalytics feature the following event types.
 
 | Event            | Description                                  |       
 | ---------------- | :------------------------------------------- |
-| Business         | In-App Purchases supporting receipt validation on GA servers. |
+| Business         | In-App Purchases. |
 | Resource         | Managing the flow of virtual currencies - like gems or lives. |
 | Progression      | Level attempts with Start, Fail & Complete event. |
 | Error            | Submit exception stack traces or custom error messages. |
