@@ -1,4 +1,4 @@
-Business events are used to track (and validate) real-money transactions.
+Business events are used to track real-money transactions.
 
 <br>
 
