@@ -28,7 +28,7 @@ Enable verbose log when troubleshooting events.
 GameAnalytics.SetEnabledVerboseLog(true);
 ```
 
-This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
+This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that needs inspection.
 
 Troubleshooting example.
 ``` c#
