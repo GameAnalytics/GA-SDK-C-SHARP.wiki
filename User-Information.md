@@ -2,11 +2,11 @@ During the game it is possible to set information about your users that will the
 
 * gender
 * Facebook ID
-* birthyear (age)
+* birth year (age)
 
 > :information_source:<br>
 > These user values will persist cross session/game-launch.<br>
-> Set them to nil to reset.
+> Set them to null to reset.
 
 <br>
 Set gender.
@@ -14,7 +14,7 @@ Set gender.
 GameAnalytics.SetGender(EGAGender.Female);
 ```
 
-Set birthyear.
+Set birth year.
 ``` c#
 GameAnalytics.SetBirthYear(1980);
 ```
