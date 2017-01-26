@@ -38,9 +38,9 @@ itemId        | string  | For **sink** events it can describe the specific item 
 
 <br>
 > :warning:<br>
-> Be carefull to **not** call the resource event too often ! <br>
+> Be careful to **not** call the resource event too often ! <br>
 > <br>
-> In a game where the user collect coins fairly fast you should **not** call a Source event on each pickup. Instead you should count the coins and send a single Source event when the user either complete or fail the level.
+> In a game where the user collects coins fairly fast you should **not** call a Source event on each pickup. Instead you should count the coins and send a single Source event when the user either completes or fails the level.
 
 <br>
 > :information_source:  
