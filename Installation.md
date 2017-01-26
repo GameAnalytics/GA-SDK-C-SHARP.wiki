@@ -24,7 +24,9 @@ Universal Windows Platform (UWP)
 ####Using Nuget
 
 - Add **GameAnalytics.UWP.SDK** package from Nuget package manager
-- Nothing further needs to be done
+- Make sure you have added the following Extension SDKs:
+  - SQLite for Universal Windows Platform
+  - Visual C++ 2015 Runtime for Universal Windows Platform Apps
 
 ####Manual installation
 
