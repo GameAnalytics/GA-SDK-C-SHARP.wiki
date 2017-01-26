@@ -1,4 +1,4 @@
-Progression events are used to track **attempts at completing** some part of a game (level, area). A defined area follow a 3 tier hierarchy structure (could be world:stage:level) to indicate what part of the game the player is trying to complete.
+Progression events are used to track **attempts at completing** some part of a game (level, area). A defined area follows a 3 tier hierarchy structure (could be world:stage:level) to indicate what part of the game the player is trying to complete.
 
 When a player is starting a progression attempt a **start** event should be added.<br>
 When the player then finishes the attempt a **fail** or **complete** event should be added along with a score if needed.
