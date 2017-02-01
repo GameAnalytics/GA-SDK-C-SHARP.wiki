@@ -14,11 +14,13 @@ Setting each custom dimension.
 GameAnalytics.SetCustomDimension01("ninja");
 GameAnalytics.SetCustomDimension02("dolphin");
 GameAnalytics.SetCustomDimension03("horde");
+
+GameAnalytics.SetCustomDimension03(""); // reset custom dimension 3
 ```
 
 Field            | Type    | Description | Example
 :---------------- | :------- | :------------- | :-----------
-customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to nil to reset. | ninja
+customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to empty string or null to reset. | ninja
 
 <br>
 > :information_source: <br>
