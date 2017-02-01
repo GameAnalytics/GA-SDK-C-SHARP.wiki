@@ -9,7 +9,7 @@ During the game it is possible to set the **active** value for each custom dimen
 * Resource
 * Progression
 
-Setting each custom dimension.
+Setting each custom dimension. To reset a set custom dimension simply just set it to empty string or null.
 ``` c#
 GameAnalytics.SetCustomDimension01("ninja");
 GameAnalytics.SetCustomDimension02("dolphin");
