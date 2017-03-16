@@ -9,7 +9,8 @@ GameAnalytics.Initialize("[game key]", "[secret key]");
 > Don't have any keys yet?<br>
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
-<br>
+&nbsp;
+
 Below is a common example of the code placed in a method lets call it **OnStart** (which is called at the beginning of the game).
 
 ``` c#  
@@ -40,5 +41,6 @@ namespace MyGame
 }
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+&nbsp;
+
+[**NEXT &nbsp;→**](About-Events)
