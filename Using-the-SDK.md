@@ -6,6 +6,7 @@ There are 3 phases the SDK will go through.
 3. adding events or changing dimensions
 
 &nbsp;
+
 **Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called.    
 
 **Initialize** call will start the SDK and activate the first session.  
