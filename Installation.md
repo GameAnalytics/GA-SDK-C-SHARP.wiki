@@ -21,6 +21,9 @@ Universal Windows Platform (UWP)
 
 ### How to install
 
+Dependencies:
+- SQLite for Universal Windows Platform (installed through Tools -> Extensions and Updates... -> Online -> Search for "SQLite for Universal Windows Platform")
+
 #### Using Nuget
 
 - Add **GameAnalytics.UWP.SDK** package from Nuget package manager
