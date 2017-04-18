@@ -44,6 +44,11 @@ Universal Windows 8
 
 ### How to install
 
+Dependencies:
+- SQLite for Windows Runtime (installed through Tools -> Extensions and Updates... -> Online -> Search for "SQLite for Windows Runtime")
+- SQLite for Windows Phone (installed through Tools -> Extensions and Updates... -> Online -> Search for "SQLite for Windows Phone")
+- SQLite for Windows Phone 8.1 (installed through Tools -> Extensions and Updates... -> Online -> Search for "SQLite for Windows Phone 8.1")
+
 #### Using Nuget
 
 - Add **GameAnalytics.WSA.SDK** package from Nuget package manager
